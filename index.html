@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6f4564">
+<title>إلى نور ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:#fff;background:radial-gradient(circle at 20% 10%,#a77b9b 0,#76516f 38%,#38283f 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:28px 28px}
+.wrap{width:min(92%,680px);margin:0 auto;padding:34px 0 55px;text-align:center;position:relative}
+.kicker{letter-spacing:3px;font-size:11px;color:#f4dce9;margin:18px 0}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(44px,12vw,78px);margin:8px 0;color:#ffe6ee;text-shadow:0 4px 22px #321b38}
+.sub{font-size:15px;color:#f8e8f0}
+.envelope-area{margin:48px auto 24px;perspective:900px}
+.envelope{width:min(82vw,340px);height:218px;margin:auto;position:relative;background:#e9c9d8;border-radius:8px;box-shadow:0 18px 45px #21152688;cursor:pointer;border:0;display:block}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#d8aebe 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49%,#d8aebe 50%) right/50% 100% no-repeat;z-index:2}
+.flap{position:absolute;inset:0 0 auto;height:58%;background:#f3dce6;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;left:50%;top:49%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:#a73561;color:white;display:grid;place-items:center;font-size:27px;box-shadow:0 4px 12px #65314f66}
+.envelope-label{position:absolute;z-index:5;bottom:18px;left:0;right:0;color:#75455f;font-size:17px;font-weight:bold}
+button.open{border:1px solid #f6dce8;border-radius:30px;padding:14px 36px;background:#f7e6ee;color:#71445f;font-size:19px;font-weight:bold;box-shadow:0 8px 25px #21152655;cursor:pointer}
+button.open:disabled{opacity:.8}
+.letter{display:none;margin:30px auto 0;padding:28px 23px;background:#fff8fb;color:#68465b;border-radius:18px;box-shadow:0 16px 45px #21152666;line-height:2.15;font-size:18px;white-space:pre-line;animation:rise .8s ease;text-align:center}
+.letter.show{display:block}
+.letter .heart{font-size:26px;display:block;margin-top:14px}
+.gallery{display:none;margin:35px auto 0}
+.gallery.show{display:block;animation:rise .9s ease}
+.gallery h2{font-family:Georgia,serif;font-size:30px;color:#ffe6ee;font-weight:400;margin-bottom:8px}
+.gallery-intro{color:#f4dce9;font-size:14px;margin:0 0 20px}
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
+.photo{background:#fff8fb;color:#75455f;padding:9px 9px 15px;box-shadow:0 8px 24px #21152666;transform:rotate(-2deg)}
+.photo:nth-child(even){transform:rotate(2deg);margin-top:22px}
+.photo img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#ead8e2;display:block}
+.photo span{display:block;padding-top:10px;font-family:Georgia,serif}
+.moon-card{margin:28px auto 0;max-width:340px;background:#fff8fb;color:#75455f;padding:10px 10px 17px;box-shadow:0 8px 24px #21152666;transform:rotate(-1deg)}
+.moon-card img{width:100%;display:block;max-height:330px;object-fit:contain;background:#08080a}
+.moon-card span{display:block;padding-top:12px}
+.video-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
+.video-card{background:#fff8fb;color:#75455f;padding:10px;border-radius:12px;box-shadow:0 8px 24px #21152666}
+.video-card video{width:100%;max-height:420px;border-radius:7px;background:#111;display:block}
+.video-card span{display:block;padding:10px 4px 2px}
+.note{font-size:12px;color:#f2dce8;line-height:1.8;margin-top:24px}
+.spark{position:fixed;bottom:-30px;animation:float 9s linear infinite;opacity:.6;pointer-events:none}
+@keyframes float{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.letter{font-size:16px;padding:23px 17px}.envelope{height:190px}.photo-grid{gap:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">A LITTLE SURPRISE, MADE WITH LOVE</div>
+  <h1>إلى نور</h1>
+  <div class="sub">عندي ليك حاجة صغيرة من قلبي ❤️</div>
+  <div class="envelope-area">
+    <button class="envelope" id="envelope" aria-label="افتحي الرسالة">
+      <span class="flap" id="flap"></span>
+      <span class="seal">♥</span>
+      <span class="envelope-label">رسالة خاصة ليك يا نور</span>
+    </button>
+  </div>
+  <button class="open" id="open">أفتح 💌</button>
+  <article class="letter" id="letter">
+    3ineya nhebk barchaaaa w mahma ysir beinetna rani dima nab9a nhebk w manhbch tab9a met8chcha meni w Rak berasmi a8la w a3az ensen 3le 9albi meli 3raftek nhes f rohi farhan w denya mahleha nheb tbi3tek w zinek w kol haja fik ye ahla w achab tofla f denya ❤️❤️❤️❤️💞💞💞💞💞
+    <span class="heart">❤️ 🌹 ❤️</span>
+  </article>
+  <section class="gallery" id="gallery">
+    <h2>أحلى نور في الدنيا</h2>
+    <p class="gallery-intro">كل تصويرة فيهم ذكرى حلوة منك ❤️</p>
+    <div class="photo-grid">
+      <div class="photo"><img src="assets/nour-1.jpg" alt="نور"><span>Beautiful you ♡</span></div>
+      <div class="photo"><img src="assets/nour-2.jpg" alt="نور"><span>My favorite girl ♡</span></div>
+      <div class="photo"><img src="assets/nour-3.jpg" alt="نور"><span>My sunshine ♡</span></div>
+    </div>
+    <div class="moon-card"><img src="assets/moon.jpg" alt="القمر"><span>حتى القمر يذكرني بيك 🌙</span></div>
+    <h2 style="margin-top:36px">لحظات أخرى 🎞️</h2>
+    <div class="video-grid">
+      <div class="video-card"><video controls playsinline preload="metadata" src="assets/memory-1.mp4"></video><span>ذكرى حلوة ❤️</span></div>
+      <div class="video-card"><video controls playsinline preload="metadata" src="assets/memory-2.mp4"></video><span>لحظة من لحظاتك 💞</span></div>
+      <div class="video-card"><video controls playsinline preload="metadata" src="assets/memory-3.mp4"></video><span>ديما منوّرة 🌹</span></div>
+    </div>
+  </section>
+  <p class="note">صُنعت خصيصاً لنور بكل حب 💗</p>
+</div>
+<script>
+const openBtn=document.getElementById('open');
+const envelope=document.getElementById('envelope');
+const flap=document.getElementById('flap');
+const letter=document.getElementById('letter');
+const gallery=document.getElementById('gallery');
+function reveal(){
+  if(openBtn.disabled)return;
+  flap.style.transform='rotateX(180deg)';
+  openBtn.textContent='❤️';
+  openBtn.disabled=true;
+  setTimeout(()=>{letter.classList.add('show');gallery.classList.add('show');},450);
+}
+openBtn.addEventListener('click',reveal);
+envelope.addEventListener('click',reveal);
+for(let i=0;i<13;i++){
+ const s=document.createElement('div');s.className='spark';s.textContent=['♡','♥','✿'][i%3];
+ s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*8)+'s';s.style.fontSize=(14+Math.random()*18)+'px';document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
